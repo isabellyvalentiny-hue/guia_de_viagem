@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guia de Viagem</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: #081c15;
+      color: #ffffff;
+      overflow-x:hidden;
+    }
+
+    header{
+      background: linear-gradient(135deg,#081c15,#1b4332,#2d6a4f);
+      padding: 40px 20px;
+      text-align:center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1{
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color:#d8f3dc;
+    }
+
+    header p{
+      font-size:1.2rem;
+      color:#b7e4c7;
+    }
+
+    nav{
+      background:#1b4332;
+      padding:15px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0 2px 8px rgba(0,0,0,0.4);
+    }
+
+    nav ul{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      list-style:none;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#d8f3dc;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#95d5b2;
+    }
+
+    .banner{
+      height:400px;
+      background-image:url('ponte2.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .banner h2{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:15px;
+      font-size:2.5rem;
+      color:#d8f3dc;
+    }
+
+    .container{
+      width:90%;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:2.3rem;
+      color:#95d5b2;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:#1b4332;
+      border-radius:15px;
+      overflow:hidden;
+      transition:0.4s;
+      box-shadow:0 4px 12px rgba(0,0,0,0.5);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:15px;
+      color:#d8f3dc;
+    }
+
+    .card-content p{
+      margin-bottom:20px;
+      color:#cfe1d3;
+      line-height:1.6;
+    }
+
+    .btns{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    .btn{
+      text-decoration:none;
+      background:#2d6a4f;
+      color:white;
+      padding:12px;
+      border-radius:10px;
+      text-align:center;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      background:#40916c;
+    }
+
+    footer{
+      background:#1b4332;
+      text-align:center;
+      padding:30px;
+      margin-top:40px;
+      color:#d8f3dc;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2.2rem;
+      }
+
+      .banner h2{
+        font-size:1.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Guia de Viagem</h1>
+    <p>Descubra comidas, hotéis e pontos turísticos de várias cidades.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#cidades">Cidades</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+    </ul>
+  </nav>
+
+  <section class="banner">
+    <h2>Explore lugares incríveis com um guia completo de viagem.</h2>
+  </section>
+
+  <main class="container">
+
+    <h2 class="section-title" id="cidades">Cidades Disponíveis</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="unnamed.webp" alt="Daegu - KR">
+
+        <div class="card-content">
+          <h3>Daegu Dalseong Park - KR</h3>
+
+          <p>
+            Conhecida por sua rica herança cultural, festivais tradicionais e desenvolvimento moderno, Daegu é uma das principais cidades da Coreia do Sul.
+          </p>
+
+         <a class="btn" href="daegu.html">Explorar Daegu</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="castelo-de-edimburgo-escocia.webp" alt="Edimburgo">
+
+        <div class="card-content">
+          <h3>Edimburgo - SCO</h3>
+
+          <p>
+           Edimburgo é a vibrante e histórica capital da Escócia, famosa por sua atmosfera medieval na Old Town e arquitetura georgiana na New Town. 
+          </p>
+
+          <a class="btn" href="edimburgo.html">Explorar Edimburgo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="cartagenapaisa.jpeg" alt="Cartagena">
+
+        <div class="card-content">
+          <h3>Cartagena - CO</h3>
+
+          <p>
+           Cartagena, na costa caribenha da Colômbia, é um destino vibrante que mistura um centro histórico fortificado e ruas coloniais coloridas com praias paradisíacas e excelente gastronomia.
+          </p>
+
+          <a class="btn" href="cartagena.html">Explorar Cartagena</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="riodejaneiropaisagem.webp" alt="Rio de Janeiro">
+
+        <div class="card-content">
+          <h3>Rio de Janeiro - BR</h3>
+
+          <p>
+            O Rio de Janeiro é a segunda maior metrópole do Brasil, mundialmente famosa por suas paisagens naturais exuberantes entre a montanha e o mar.
+          </p>
+
+         <a class="btn" href="riodejaneiro.html">Explorar Rio de Janeiro</a>
+        </div>
+      </div>
+
+    </div>
+
+    <section id="sobre" style="margin-top:80px;">
+      <h2 class="section-title">Sobre o Projeto</h2>
+
+      <p style="
+        text-align:center;
+        line-height:2;
+        max-width:900px;
+        margin:auto;
+        color:#cfe1d3;
+        font-size:1.1rem;
+      ">
+        Este site foi desenvolvido como um guia turístico digital, com o objetivo de ajudar visitantes a conhecer melhor cidades ao redor do mundo. O sistema possui páginas específicas para comidas típicas, hotéis e pontos turísticos, permitindo uma navegação prática e organizada entre destinos como Coreia do Sul, Escócia, Colômbia e Brasil
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Projeto Escolar - Guia de Viagem Pelo Mundo © 2026</p>
+  </footer>
+
+</body>
+</html>

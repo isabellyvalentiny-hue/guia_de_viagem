@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cartagena - Guia Turístico</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#081c15;
+    color:white;
+}
+
+header{
+    background:linear-gradient(135deg,#1b4332,#2d6a4f);
+    padding:50px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.4);
+}
+
+header h1{
+    font-size:3rem;
+    color:#d8f3dc;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#b7e4c7;
+    font-size:1.2rem;
+}
+
+.banner{
+    height:300px;
+    background-image:url('cartagenapaisagem.webp');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.banner h2{
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+    border-radius:12px;
+    color:#d8f3dc;
+    font-size:2rem;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.section{
+    margin-bottom:70px;
+}
+
+.section h2{
+    color:#95d5b2;
+    margin-bottom:25px;
+    font-size:2.2rem;
+    border-left:6px solid #40916c;
+    padding-left:15px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1b4332;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 4px 12px rgba(0,0,0,0.4);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:12px;
+    color:#d8f3dc;
+}
+
+.card-content p{
+    line-height:1.6;
+    color:#cfe1d3;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 20px;
+    background:#2d6a4f;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.back-btn:hover{
+    background:#40916c;
+}
+
+footer{
+    background:#1b4332;
+    text-align:center;
+    padding:25px;
+    color:#d8f3dc;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.2rem;
+    }
+
+    .banner h2{
+        font-size:1.5rem;
+        text-align:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cartagena</h1>
+    <p>A cidade onde os vendedores de frutas dão cor e vida às praças coloniais de paralelepípedo.</p>
+</header>
+
+<section class="banner">
+    <h2>Explore as belezas de Cartagena</h2>
+</section>
+
+<div class="container">
+
+    <section class="section">
+
+        <h2>Comidas Típicas</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="arepa.webp" alt="Arepa de Huevo">
+
+                <div class="card-content">
+                    <h3>Arepa de Huevo</h3>
+
+                    <p>
+                        A Arepa de Huevo é um prato tradicional da culinária colombiana, típico da região caribenha. Consiste em uma massa de farinha de milho frita, dourada e crocante, recheada com um ovo inteiro que é cozido (ou frito) diretamente dentro da massa.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="carimañolas.avif" alt="Carimañolas">
+
+                <div class="card-content">
+                    <h3>Carimañolas</h3>
+
+                    <p>
+                        As carimañolas (ou caribañolas) são bolinhos fritos tradicionais das regiões costeiras do Caribe, muito populares na Colômbia e no Panamá. São feitos com uma massa de mandioca (macaxeira) cozida e amassada, recheados, modelados em formato de torpedo ou charuto e fritos até dourarem.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Hotéis</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="PlayaNorteHotel.webp" alt="Playa Norte Hotel">
+
+                <div class="card-content">
+                    <h3>Playa Norte Hotel</h3>
+
+                    <p>
+                        O Playa Norte Hotel (também conhecido como Playa Norte by Deco ou Hotel Playa Norte by DOT Light) é uma opção 4 estrelas localizada no distrito de La Boquilla, em Cartagena das Índias (Colômbia). Fica a apenas 7 minutos a pé da praia e próximo do Convento La Popa de la Galera.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="SofitelBarúCartagena.jpg" alt="Sofitel Barú Cartagena ">
+
+                <div class="card-content">
+                    <h3>Sofitel Barú Cartagena </h3>
+
+                    <p>
+                       O Sofitel Barú Cartagena Beach Resort é um luxuoso hotel 5 estrelas na Isla Barú, Colômbia. A propriedade integra a sofisticação francesa ao design tropical à beira-mar, com quartos amplos e vista para o mar. Oferece praia privativa, spas, centro de bem-estar e gastronomia requintada.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Pontos Turísticos</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="CidadeAmuralhada.webp" alt="Cidade Amuralhada">
+
+                <div class="card-content">
+                    <h3>Cidade Amuralhada</h3>
+
+                    <p>
+                        A Cidade Amuralhada, localizada no centro histórico de Cartagena das Índias, é o coração turístico do Caribe colombiano. Construída nos séculos XVI e XVII para proteger o porto de invasões e piratas, é hoje Patrimônio da Humanidade pela UNESCO, famosa por seus casarões coloniais, ruas coloridas e varandas floridas.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="Torre_do_Relógio.webp" alt="Torre do Relógio">
+
+                <div class="card-content">
+                    <h3>Torre do Relógio</h3>
+
+                    <p>
+                        A Torre do Relógio (Torre del Reloj ou Puerta del Reloj) em Cartagena das Índias, Colômbia, é o principal portal de entrada da Cidade Amuralhada. Com cerca de 30 metros de altura, o monumento é coroado por um relógio suíço e une a praça de La Paz ao movimentado bairro de Getsemaní.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <a class="back-btn" href="index.html">Voltar para página inicial</a>
+
+</div>
+
+<footer>
+    <p>Guia de Viagem Pelo Mundo © 2026</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Daegu - Guia Turístico</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#081c15;
+    color:white;
+}
+
+header{
+    background:linear-gradient(135deg,#1b4332,#2d6a4f);
+    padding:50px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.4);
+}
+
+header h1{
+    font-size:3rem;
+    color:#d8f3dc;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#b7e4c7;
+    font-size:1.2rem;
+}
+
+.banner{
+    height:300px;
+    background-image:url('torre.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.banner h2{
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+    border-radius:12px;
+    color:#d8f3dc;
+    font-size:2rem;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.section{
+    margin-bottom:70px;
+}
+
+.section h2{
+    color:#95d5b2;
+    margin-bottom:25px;
+    font-size:2.2rem;
+    border-left:6px solid #40916c;
+    padding-left:15px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1b4332;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 4px 12px rgba(0,0,0,0.4);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:12px;
+    color:#d8f3dc;
+}
+
+.card-content p{
+    line-height:1.6;
+    color:#cfe1d3;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 20px;
+    background:#2d6a4f;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.back-btn:hover{
+    background:#40916c;
+}
+
+footer{
+    background:#1b4332;
+    text-align:center;
+    padding:25px;
+    color:#d8f3dc;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.2rem;
+    }
+
+    .banner h2{
+        font-size:1.5rem;
+        text-align:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Daegu Dalseong Park - KR</h1>
+    <p>Uma cidade vibrante da Coreia do Sul, conhecida por sua cultura, modernidade e tradição.</p>
+</header>
+
+<section class="banner">
+    <h2>Descubra as belezas de Daegu Dalseong</h2>
+</section>
+
+<div class="container">
+
+    <section class="section">
+
+        <h2>Comidas Típicas</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="comida9.jpeg" alt="Bogeo Bulgogi">
+
+                <div class="card-content">
+                    <h3>Bogeo Bulgogi</h3>
+
+                    <p>
+                         O Bogeo Bulgogi (복어불고기) é um prato tradicional da culinária coreana feito com filé de baiacu sem pele e sem espinhas, marinado e grelhado com broto de feijão, vegetais frescos e um molho apimentado.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="comida12.jpeg" alt="Jjim-galbi">
+
+                <div class="card-content">
+                    <h3>Jjim-galbi</h3>
+
+                    <p>
+                         O Jjim-galbi (ou Galbi-jjim) é um clássico da culinária coreana feito com costela bovina. Braseada lentamente, a carne é cozida até derreter na boca e se soltar do osso. O molho é a grande estrela: uma combinação equilibrada e rica de sabores doces e salgados, que incorpora shoyu, alho, óleo de gergelim e frutas, como pera asiática ou maçã.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Hotéis</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="hotelinter.webp" alt="Hotel Inter-Burgo EXCO">
+
+                <div class="card-content">
+                    <h3>Hotel Inter-Burgo EXCO</h3>
+
+                    <p>
+                        O Hotel Inter-Burgo EXCO é um hotel 4 estrelas localizado em Daegu, na Coreia do Sul, situado em frente ao Centro de Exposições e Convenções (EXCO). Ideal para viajantes a negócios e turistas, o hotel oferece quartos equipados com Wi-Fi gratuito, piscina ao ar livre, academia, sauna e diversas opções de restaurantes. 
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="hotelsung.jpg" alt="Hotel Susung">
+
+                <div class="card-content">
+                    <h3>Susung</h3>
+
+                    <p>
+                         O Hotel Susung (também conhecido como Hotel Suseong) é um renomado resort de águas termais de 4 estrelas localizado nas encostas do Monte Beobisan em Daegu, Coreia do Sul. Famoso por sua deslumbrante piscina de borda infinita na cobertura e banheiras de hidromassagem privativas com águas termais, o hotel oferece uma vista panorâmica privilegiada para o Lago Suseongmot.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Pontos Turísticos</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="parquedaegu.jpg" alt="Parque Apsan">
+
+                <div class="card-content">
+                    <h3>Parque Apsan</h3>
+
+                    <p>
+                        O Parque Apsan (Apsan Park) é o maior parque natural urbano de Daegu, na Coreia do Sul. Abrange a base da Montanha Apsan e oferece vistas panorâmicas, trilhas arborizadas e um famoso observatório com teleférico, sendo um refúgio muito popular tanto para moradores quanto para turistas.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="templodaegu.jpg" alt="Templo Donghwasa">
+
+                <div class="card-content">
+                    <h3>Templo Donghwasa</h3>
+
+                    <p>
+                        O Templo Donghwasa é um histórico templo budista da Ordem Jogye, localizado nas encostas da montanha Palgongsan em Daegu, Coreia do Sul. Fundado em 493, é famoso pela imensa estátua de Buda de pedra (Yaksa Yeorae Daebul) e por oferecer retiros espirituais de imersão (templestay) em meio à natureza.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <a class="back-btn" href="index.html">Voltar para página inicial</a>
+
+</div>
+
+<footer>
+    <p>Guia de Viagem Pelo Mundo © 2026</p>
+</footer>
+
+</body>
+</html>
